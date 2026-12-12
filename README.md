@@ -5,6 +5,8 @@ for, and where the requests actually landed. It reads a saved capture, a pair of
 `kubectl` outputs, or the current cluster — no GPU, device plugin, or exporter
 required.
 
+![gpuscope report](docs/demo.png)
+
 ```console
 $ gpuscope --from examples/capture.json
 GPU allocation — examples/capture.json
